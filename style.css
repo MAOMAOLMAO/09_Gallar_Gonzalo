@@ -1,0 +1,196 @@
+/*
+  style.css
+  Estilos para la landing "Los 30 Dinosaurios Más Famosos"
+  Mobile-first, responsive, sin JavaScript. Comentarios incluidos.
+*/
+
+:root{
+  /* Paleta prehistórica */
+  --bg: #f3efe6; /* arena claro */
+  --cream: #efe6d8;
+  --sand: #e1d3b8;
+  --earth: #8b6b4c; /* marrón tierra */
+  --forest: #2f5d46; /* verde bosque */
+  --terracotta: #b45a3b;
+  --dark: #2b2b2b;
+  --muted: #6b6b6b;
+  --glass: rgba(255,255,255,0.6);
+  --card-shadow: 0 6px 18px rgba(43,43,43,0.12);
+  --accent: #9bbf9a; /* verde pálido */
+}
+
+/* Tipografía base */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin:0;
+  background: linear-gradient(180deg, var(--bg) 0%, #efe8da 100%);
+  color:var(--dark);
+  -webkit-font-smoothing:antialiased;
+  line-height:1.45;
+}
+
+.container{
+  width:100%;
+  padding:1rem;
+  margin:0 auto;
+  max-width:1200px;
+}
+
+/* Header */
+.site-header{
+  background: linear-gradient(90deg, rgba(47,93,70,0.08), rgba(180,90,59,0.04));
+  border-bottom:1px solid rgba(43,43,43,0.05);
+  position:sticky;
+  top:0;
+  z-index:40;
+}
+.header-inner{
+  display:flex;
+  gap:1rem;
+  align-items:center;
+  justify-content:space-between;
+}
+.site-title{
+  font-size:1.05rem;
+  margin:0.6rem 0;
+  color:var(--forest);
+  font-weight:700;
+}
+.main-nav{
+  display:flex;
+  gap:0.75rem;
+}
+.nav-link{
+  color:var(--muted);
+  text-decoration:none;
+  padding:0.5rem 0.7rem;
+  border-radius:8px;
+  transition:all 180ms ease;
+}
+.nav-link:hover{background:var(--glass); color:var(--forest)}
+
+/* Hero */
+.hero{
+  padding:2.25rem 0;
+}
+.hero-inner{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:1rem;
+  align-items:center;
+}
+.hero-title{
+  font-size:1.75rem;
+  margin:0 0 0.5rem 0;
+  color:var(--earth);
+}
+.hero-lead{margin:0 0 0.5rem 0; color:var(--dark);}
+.cta{
+  display:inline-block;
+  background:linear-gradient(180deg,var(--forest),#244834);
+  color:white;
+  padding:0.75rem 1rem;
+  border-radius:12px;
+  text-decoration:none;
+  box-shadow:0 8px 20px rgba(47,93,70,0.15);
+  transition:transform 220ms ease, box-shadow 220ms ease;
+}
+.cta:hover{transform:translateY(-3px); box-shadow:0 14px 30px rgba(47,93,70,0.18)}
+
+.hero-visual{display:block;}
+.hero-silhouette{
+  width:100%;
+  height:160px;
+  background: linear-gradient(180deg,var(--earth),var(--terracotta));
+  border-radius:14px;
+  mask-image: radial-gradient(circle at 20% 30%, transparent 0 38%, black 39%);
+  box-shadow:var(--card-shadow);
+}
+
+/* About */
+.about{padding:1.5rem 0}
+.about h2{margin-top:0;color:var(--forest)}
+.about-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.about-card{background:linear-gradient(180deg, rgba(255,255,255,0.5), rgba(255,255,255,0.3));padding:1rem;border-radius:12px;box-shadow:var(--card-shadow)}
+
+/* Gallery */
+.gallery{padding:1.5rem 0}
+.gallery h2{color:var(--forest)}
+.gallery-intro{color:var(--muted)}
+
+.grid{
+  margin-top:1rem;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:1rem;
+}
+
+/* Card básica (imagen encima, texto abajo) */
+.card{
+  display:flex;
+  flex-direction:column;
+  gap:0.5rem;
+  background: linear-gradient(180deg, #fff, var(--cream));
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:var(--card-shadow);
+  border:2px solid rgba(0,0,0,0.03);
+  transition:transform 260ms cubic-bezier(.2,.9,.2,1), box-shadow 260ms ease;
+}
+.card:hover{transform:translateY(-6px); box-shadow:0 20px 40px rgba(43,43,43,0.16)}
+.card-media{width:100%;height:180px;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 320ms ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:0.8rem}
+.card h3{margin:0 0 0.35rem 0;color:var(--earth)}
+.card p{margin:0 0 0.6rem 0;color:var(--muted)}
+.meta{list-style:none;padding:0;margin:0;color:var(--dark);font-size:0.95rem}
+.meta li{margin:0.15rem 0}
+
+/* Diferenciar por dieta */
+.card.carnivoro{border-left:6px solid #b45a3b}
+.card.herbivoro{border-left:6px solid #2f5d46}
+.card.omnivoro{border-left:6px solid #9b7a4f}
+
+/* Footer */
+.site-footer{background:linear-gradient(180deg, #efe6d8, #e6dbc2);padding:1.25rem 0;border-top:1px solid rgba(43,43,43,0.06)}
+.footer-inner{display:grid;gap:0.75rem}
+.footer-note p{margin:0;color:var(--dark)}
+.footer-credits p{margin:0;color:var(--muted);font-size:0.95rem}
+.back-to-top{justify-self:end;display:inline-block;margin-top:0.5rem;background:var(--forest);color:white;padding:0.5rem 0.75rem;border-radius:10px;text-decoration:none}
+
+/* Responsive: tablets and up */
+
+@media(min-width:700px){
+  .hero-inner{grid-template-columns:1fr 360px}
+  .hero-silhouette{height:220px}
+  .about-grid{grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* Desktop */
+@media(min-width:1100px){
+  .container{padding:2rem}
+  .site-title{font-size:1.2rem}
+  .hero-title{font-size:2.2rem}
+  .grid{grid-template-columns:repeat(3,1fr);gap:1.25rem}
+  .card-media{height:200px}
+}
+
+/* Very wide screens: cuatro columnas */
+@media(min-width:1400px){
+  .grid{grid-template-columns:repeat(4,1fr);gap:1.5rem}
+  .card-media{height:180px}
+}
+
+/* Ajustes visuales sutiles */
+.card h3{font-size:1.05rem}
+.card p{font-size:0.95rem}
+
+/* Accesibilidad: foco visible */
+.nav-link:focus, .cta:focus, .back-to-top:focus{outline:3px solid rgba(155,191,154,0.35);outline-offset:3px}
+
+/* Notas para quien edita: coloque imágenes en la carpeta images/ con los nombres usados arriba */

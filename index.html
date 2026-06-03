@@ -1,0 +1,567 @@
+<!doctype html>
+<!--
+  Landing: "Los 30 Dinosaurios Más Famosos"
+  Archivo: index.html
+  Hecho únicamente con HTML5 semántico y enlaza style.css
+  Nota: Las rutas de imagen usan la carpeta 'images/' por consistencia. Reemplaza por tus imágenes locales según necesites.
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Los 30 Dinosaurios Más Famosos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Los 30 Dinosaurios Más Famosos</h1>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#dinosaurios">Galería</a>
+        <a class="nav-link" href="#footer">Créditos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Sección introductoria">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h2 class="hero-title">Explora la era prehistórica con rigor científico</h2>
+        <p class="hero-lead">Los dinosaurios dominaron la Tierra durante más de 160 millones de años. Esta enciclopedia visual presenta 30 de las especies más conocidas, con datos sobre su periodo, dieta y tamaño estimado.</p>
+        <p class="hero-lead">Aprende cuándo vivieron, cómo se descubrieron sus fósiles y qué nos cuentan sobre la evolución y el planeta.</p>
+        <a class="cta" href="#dinosaurios">Ver la galería</a>
+      </div>
+      <figure class="hero-visual" aria-hidden="true">
+        <!-- Si prefieres una imagen, reemplaza la siguiente caja por una <img src="images/hero.jpg" alt="..."> -->
+        <div class="hero-silhouette" role="img" aria-label="Silueta de dinosaurio estilizada"></div>
+      </figure>
+    </div>
+  </section>
+
+  <main>
+    <!-- Sobre los dinosaurios -->
+    <section id="sobre" class="about container" aria-labelledby="sobre-title">
+      <h2 id="sobre-title">Sobre los dinosaurios</h2>
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>Breve historia</h3>
+          <p>Los dinosaurios aparecieron en el período Triásico (hace ~250 millones de años) y prosperaron durante el Jurásico y el Cretácico. Se diversificaron en formas bípedas, cuadrúpedas, voladoras y acuáticas (aunque los reptiles marinos como Mosasaurus no son estrictamente dinosaurios).</p>
+        </article>
+        <article class="about-card">
+          <h3>Triásico, Jurásico y Cretácico</h3>
+          <p>Triásico (252–201 Ma): aparición y primeros pasos evolutivos. Jurásico (201–145 Ma): gran diversificación de saurópodos y carnívoros. Cretácico (145–66 Ma): auge de hadrosaurios, ceratópsidos y los grandes terópodos; finalizó con un evento de extinción masiva.</p>
+        </article>
+        <article class="about-card">
+          <h3>Curiosidades y paleontología</h3>
+          <p>Los fósiles se descubren en sedimentos antiguos; la paleontología combina geología, biología y química. Muchos dinosaurios tenían plumas o estructuras filamentosas; los análisis modernos reescriben constantemente lo que creemos saber.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Galería principal -->
+    <section id="dinosaurios" class="gallery container" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Galería: 30 Dinosaurios</h2>
+      <p class="gallery-intro">Cada ficha incluye nombre, imagen (ruta local sugerida), breve descripción, periodo, dieta y tamaño estimado.</p>
+
+      <div class="grid">
+        <!-- 1 Tyrannosaurus Rex -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/TREX.JPG" alt="Tyrannosaurus rex">
+          </figure>
+          <div class="card-body">
+            <h3>Tyrannosaurus Rex</h3>
+            <p>Terópodo emblemático del Cretácico tardío, famoso por su cráneo masivo y potentes mandíbulas. Fue un depredador ápice con sentidos agudos y mandíbulas capaces de triturar huesos. Sus fósiles provienen principalmente de América del Norte.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~68–66 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~12 m de longitud; 8–14 toneladas</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 2 Velociraptor -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/RAPTOR.JPG" alt="Velociraptor">
+          </figure>
+          <div class="card-body">
+            <h3>Velociraptor</h3>
+            <p>Pequeño terópodo del Cretácico, conocido por su agilidad y una garra en forma de hoz en cada pie. Evidencias fósiles y análisis filogenéticos sugieren la presencia de plumas. Habitó en Asia central y era probablemente un cazador en grupo o solitario según evidencias debatidas.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~75–71 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~2 m de longitud; 15–20 kg</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 3 Triceratops -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/TRICERATOPS.JPG" alt="Triceratops">
+          </figure>
+          <div class="card-body">
+            <h3>Triceratops</h3>
+            <p>Ceratopsio del final del Cretácico, caracterizado por su gran gola ósea y tres cuernos sobre el rostro. Probablemente usó su cornamenta para defensa y posiblemente para displays sociales. Sus restos son abundantes en América del Norte.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~68–66 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~8–9 m de longitud; 6–12 toneladas</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 4 Stegosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/STEGO.JPG" alt="Stegosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Stegosaurus</h3>
+            <p>Stegosaurio del Jurásico tardío caracterizado por una fila de placas dorsales y una cola con púas (thagomizer). Estas estructuras pudieron usarse en displays, defensa y posiblemente termorregulación. Se alimentaba de vegetación baja y arbustos.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico tardío (~155–150 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~7–9 m de longitud; 2–5 toneladas</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 5 Brachiosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/BRAQUIO.JPG" alt="Brachiosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Brachiosaurus</h3>
+            <p>Gran saurópodo del Jurásico con cuello extremadamente largo y patas delanteras más altas que las traseras, lo que le daba postura inclinada hacia adelante. Probablemente se alimentaba de follaje alto. Fue uno de los saurópodos más imponentes encontrados.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico tardío (~154–150 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~20–25 m de longitud; varias decenas de toneladas</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 6 Spinosaurus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/SPINO.JPG" alt="Spinosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Spinosaurus</h3>
+            <p>Uno de los mayores terópodos, con una distintiva vela dorsal. Evidencias recientes lo muestran adaptado a una vida semiacuática, cazando peces y presas en ríos. Sus fósiles se han encontrado en el norte de África.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico medio (~112–93 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro / Piscevorio</li>
+              <li><strong>Tamaño:</strong> ~12–18 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 7 Allosaurus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/ALLOSAURUS.JPG" alt="Allosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Allosaurus</h3>
+            <p>Gran terópodo carnívoro del Jurásico tardío, uno de los depredadores dominantes de su ecosistema. Poseía un cráneo fuerte y dientes afilados para desgarrar carne. Sus restos se encuentran en Norteamérica y Eurasia.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico tardío (~155–145 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~8–12 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 8 Ankylosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/ANKYLOSAURUS.JPG" alt="Ankylosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Ankylosaurus</h3>
+            <p>Saurio acorazado del Cretácico tardío con extensos huesos dérmicos y una clava ósea al final de la cola. Estas adaptaciones ofrecían una defensa efectiva frente a depredadores grandes. Era un herbívoro de cuerpo bajo y compacto.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~68–66 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~6–8 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 9 Diplodocus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/DIPLODOCUS.JPG" alt="Diplodocus">
+          </figure>
+          <div class="card-body">
+            <h3>Diplodocus</h3>
+            <p>Famoso saurópodo de cuello y cola extremadamente largos del Jurásico tardío. Su estructura alargada sugiere alimentación en gran rango horizontal y quizás en follaje bajo. Fue uno de los saurópodos más largos conocidos.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico tardío (~154–152 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~24–30 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 10 Parasaurolophus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/PARASAUROLOPHUS.JPG" alt="Parasaurolophus">
+          </figure>
+          <div class="card-body">
+            <h3>Parasaurolophus</h3>
+            <p>Hadrosaurio (dinosaurio pico de pato) con un largo tubo craneal en forma de cresta posiblemente usado para vocalización y display. Fue un herbívoro eficiente, probablemente se movía en manadas y tenía un complejo comportamiento social.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~76–73 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~9–10 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 11 Pachycephalosaurus -->
+        <article class="card omnivoro">
+          <figure class="card-media">
+            <img src="images/PAQUI.JPG" alt="Pachycephalosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Pachycephalosaurus</h3>
+            <p>Conocido por su cráneo engrosado en forma de cúpula, este dinosaurio vivió a finales del Cretácico. Se debate si la cúpula se usó en combates entre individuos o en displays sociales. Era de tamaño medio y puede haber sido omnívoro o herbívoro especializado.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~70–66 Ma)</li>
+              <li><strong>Dieta:</strong> Probablemente herbívoro/omnivoro</li>
+              <li><strong>Tamaño:</strong> ~4–5 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 12 Carnotaurus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/CARNO.JPG" alt="Carnotaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Carnotaurus</h3>
+            <p>Terópodo del Cretácico tardío de América del Sur con pequeños brazos y cuernos sobre los ojos. Su cráneo y estructura sugieren un depredador rápido y especializado. Los fósiles completos provienen de Argentina.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~72–69 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~7–9 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 13 Iguanodon -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/IGUANODON.JPG" alt="Iguanodon">
+          </figure>
+          <div class="card-body">
+            <h3>Iguanodon</h3>
+            <p>Uno de los primeros dinosaurios descritos científicamente, el Iguanodon es un gran herbívoro del Cretácico temprano con un pulgar en forma de espina. Vivía en manadas y tenía adaptaciones para caminar en dos o cuatro patas.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico temprano (~126–122 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~9–10 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 14 Giganotosaurus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/GIGANOTO.JPG" alt="Giganotosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Giganotosaurus</h3>
+            <p>Gran terópodo sudamericano del Cretácico, comparable en tamaño con Tyrannosaurus. Podría haber sido uno de los mayores depredadores terrestres conocidos, cazando grandes sauropodomorfos.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~98 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~12–13 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 15 Compsognathus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/COMPSOG.JPG" alt="Compsognathus">
+          </figure>
+          <div class="card-body">
+            <h3>Compsognathus</h3>
+            <p>Pequeño terópodo del Jurásico tardío conocido por su ligereza y posible dieta basada en pequeños vertebrados e invertebrados. Sus fósiles proporcionan información sobre la anatomía de pequeños dinosaurios rápidos.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico tardío (~150 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~1 m de longitud; 2–3 kg</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 16 Apatosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/APATO.JPG" alt="Apatosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Apatosaurus</h3>
+            <p>Clásico saurópodo del Jurásico tardío con un cuerpo masivo, cuello largo y cola poderosa. Fue uno de los grandes herbívoros que pastaban en ecosistemas jurásicos. Históricamente confundido con Brontosaurus en debates taxonómicos.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico tardío (~152–151 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~21–23 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 17 Deinonychus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/DEINONYCHUS.JPG" alt="Deinonychus">
+          </figure>
+          <div class="card-body">
+            <h3>Deinonychus</h3>
+            <p>Terópodo ágil del Cretácico temprano conocido por su gran garra en el segundo dedo del pie. Fue central en la revolución científica que relacionó a los terópodos con las aves y la idea de dinosaurios activos y dinámicos.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico temprano (~115–108 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~3–4 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 18 Gallimimus -->
+        <article class="card omnivoro">
+          <figure class="card-media">
+            <img src="images/GALLIMIMUS.JPG" alt="Gallimimus">
+          </figure>
+          <div class="card-body">
+            <h3>Gallimimus</h3>
+            <p>Terópodo similar a un avestruz del Cretácico tardío, adaptado a la carrera rápida. Sus dientes reducidos sugieren una dieta omnívora u omnívora/filtradora que incluía pequeños animales y material vegetal.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~70–66 Ma)</li>
+              <li><strong>Dieta:</strong> Omnívoro</li>
+              <li><strong>Tamaño:</strong> ~6 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 19 Therizinosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/THERIZINO.JPG" alt="Therizinosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Therizinosaurus</h3>
+            <p>Dinosaurio con garras extremadamente largas y cuerpo inusual; probablemente herbívoro o folívoro. Sus grandes garras pudieron servir para alcanzar vegetación o como defensa. Es un miembro extraño y notable de los terópodos manirraptores.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~70 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro / Folívoro</li>
+              <li><strong>Tamaño:</strong> ~8–10 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 20 Utahraptor -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/UTAHRAPTOR.JPG" alt="Utahraptor">
+          </figure>
+          <div class="card-body">
+            <h3>Utahraptor</h3>
+            <p>Gran dromeosáurido del Cretácico temprano, notable por su tamaño y poderosa garra. Fue un depredador formidable que proporciona evidencia de la diversidad de raptors de gran tamaño. Sus fósiles se han encontrado en Norteamérica.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico temprano (~126 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~5–7 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 21 Corythosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/CORITO.JPG" alt="Corythosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Corythosaurus</h3>
+            <p>Hadrosaurio con una cresta hueca en la cabeza semejante a un casco; la cresta pudo servir para producir sonidos y comunicación social. Fue un herbívoro que vivía en grupos durante el Cretácico tardío en América del Norte.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~77–75 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~8–9 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 22 Albertosaurus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/ALBERTO.JPG" alt="Albertosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Albertosaurus</h3>
+            <p>Terópodo parecido a Tyrannosaurus pero de menor tamaño, que habitó en América del Norte. Probablemente cazaba en manadas o al menos en grupos, y era un depredador eficiente del Cretácico tardío.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~70–67 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~8–10 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 23 Styracosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/ESTIRA.JPG" alt="Styracosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Styracosaurus</h3>
+            <p>Ceratopsio conocido por su imponente gola y cuernos largos que emergen de su hocico y gola. Estas características habrían servido para defensa y displays dentro de la especie. Vivió en el Cretácico tardío en lo que hoy es Norteamérica.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~75–73 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~5–6 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 24 Maiasaura -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/MAIA.JPG" alt="Maiasaura">
+          </figure>
+          <div class="card-body">
+            <h3>Maiasaura</h3>
+            <p>Hadrosaurio famoso por evidencia de comportamiento de cuidado parental: nidos y crías fueron encontrados en colonias. El nombre significa 'lagarto madre'. Fue un herbívoro social del Cretácico tardío.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~76–75 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~8–10 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 25 Oviraptor -->
+        <article class="card omnivoro">
+          <figure class="card-media">
+            <img src="images/OVIR.JPG" alt="Oviraptor">
+          </figure>
+          <div class="card-body">
+            <h3>Oviraptor</h3>
+            <p>Inicialmente malinterpretado como ladrón de huevos, hallazgos posteriores muestran que Oviraptor probablemente cuidaba nidos. Poseía un pico fuerte y es un manirraptorico del Cretácico tardío con varias adaptaciones variadas.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~75–71 Ma)</li>
+              <li><strong>Dieta:</strong> Omnívoro</li>
+              <li><strong>Tamaño:</strong> ~1.5–2 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 26 Kentrosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/KENTRO.JPG" alt="Kentrosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Kentrosaurus</h3>
+            <p>Un estegosáurido del Jurásico tardío con una fila de placas y largas púas en la cola. Estas defensas pudieron servir para disuadir depredadores. Era más pequeño que algunos de los saurópodos gigantes contemporáneos.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico tardío (~155–150 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~4–5 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 27 Dilophosaurus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/DILOPHO.JPG" alt="Dilophosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Dilophosaurus</h3>
+            <p>Terópodo del Jurásico temprano con crestas gemelas en el cráneo. Fue uno de los grandes depredadores tempranos, aunque más delgado que los terópodos posteriores. No hay evidencia científica de que escupiera veneno (mito popular).</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico temprano (~193 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~6–7 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 28 Mosasaurus -->
+        <article class="card carnivoro">
+          <figure class="card-media">
+            <img src="images/MOASAURUS.JPG" alt="Mosasaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Mosasaurus</h3>
+            <p>Megarreptil marino del Cretácico tardío, poderoso depredador de los océanos. Aunque no es un dinosaurio estricto (es un reptil marino), frecuentemente aparece en estudios de fauna mesozoica por su tamaño y alcance ecológico.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~82–66 Ma)</li>
+              <li><strong>Dieta:</strong> Carnívoro (marino)</li>
+              <li><strong>Tamaño:</strong> ~12–17 m de longitud</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 29 Argentinosaurus -->
+        <article class="card herbivoro">
+          <figure class="card-media">
+            <img src="images/ARGENTINO.JPG" alt="Argentinosaurus">
+          </figure>
+          <div class="card-body">
+            <h3>Argentinosaurus</h3>
+            <p>Posiblemente uno de los mayores dinosaurios conocidos, un saurópodo gigante de Sudamérica. Las estimaciones varían, pero pudo alcanzar longitudes estremecedoras; su masa lo convierte en un candidato al mayor vertebrado terrestre conocido.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Cretácico tardío (~97–94 Ma)</li>
+              <li><strong>Dieta:</strong> Herbívoro</li>
+              <li><strong>Tamaño:</strong> ~25–35+ m de longitud (estimado)</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 30 Archaeopteryx -->
+        <article class="card omnivoro">
+          <figure class="card-media">
+            <img src="images/ARQUEO.JPG" alt="Archaeopteryx">
+          </figure>
+          <div class="card-body">
+            <h3>Archaeopteryx</h3>
+            <p>Fósil clave que muestra rasgos intermedios entre dinosaurios terópodos y aves: tenía plumas, alas y dientes. Vive en el Jurásico tardío y es considerado por muchos como una de las primeras aves conocidas o un pariente cercano de las aves tempranas.</p>
+            <ul class="meta">
+              <li><strong>Periodo:</strong> Jurásico tardío (~150 Ma)</li>
+              <li><strong>Dieta:</strong> Omnívoro/Carnívoro</li>
+              <li><strong>Tamaño:</strong> ~0.5 m de longitud (pequeño)</li>
+            </ul>
+          </div>
+        </article>
+
+      </div> <!-- .grid -->
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-note">
+        <p><strong>Nota educativa:</strong> Esta página ofrece una síntesis educativa y referenciada a conocimiento paleontológico público. Las medidas y periodos son estimaciones basadas en literatura científica; la paleontología avanza y puede actualizarse.</p>
+      </div>
+      <div class="footer-credits">
+        <p>Créditos: Contenido compilado de fuentes paleontológicas públicas y resúmenes enciclopédicos. Imágenes: reemplace las rutas en <code>images/</code> por sus archivos locales.</p>
+        <p class="copyright">&copy; 2026 Enciclopedia DinoVisual — Todos los derechos reservados</p>
+      </div>
+      <a class="back-to-top" href="#top" aria-label="Volver arriba">↑ Volver arriba</a>
+    </div>
+  </footer>
+
+</body>
+</html>
